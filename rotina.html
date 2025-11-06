@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rotina Inteligente</title>
+<style>
+body {
+margin: 0;
+font-family: "Segoe UI", Arial, sans-serif;
+background: #e8f9f6;
+color: #333;
+}
+
+header {
+background: linear-gradient(135deg, #40c9a2, #87e6d5);
+color: white;
+padding: 20px;
+text-align: center;
+position: relative;
+}
+
+header img {
+width: 95px;
+position: absolute;
+top: 15px;
+left: 20px;
+border-radius: 50%;
+box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+header h1 {
+margin: 0;
+font-size: 2rem;
+text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+}
+
+header p {
+margin: 5px 0 0;
+font-size: 1.1rem;
+}
+
+nav {
+background: #34a384;
+display: flex;
+justify-content: center;
+gap: 15px;
+padding: 12px;
+flex-wrap: wrap;
+}
+
+nav button {
+background: white;
+border: none;
+padding: 10px 18px;
+border-radius: 30px;
+cursor: pointer;
+font-weight: bold;
+color: #34a384;
+transition: 0.3s;
+box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+nav button:hover {
+background: #d1f3eb;
+transform: translateY(-2px);
+}
+
+section {
+display: none;
+max-width: 800px;
+margin: 30px auto;
+padding: 25px;
+background: white;
+border-radius: 12px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+line-height: 1.6;
+font-size: 1.05rem;
+}
+
+section.active {
+display: block;
+}
+
+h2 {
+color: #34a384;
+margin-top: 0;
+}
+
+input, textarea {
+width: 100%;
+padding: 10px;
+margin: 8px 0;
+border: 1px solid #ccc;
+border-radius: 8px;
+font-size: 1rem;
+}
+
+button.save {
+background: #34a384;
+color: white;
+border: none;
+padding: 12px 20px;
+border-radius: 30px;
+cursor: pointer;
+font-weight: bold;
+margin-top: 10px;
+transition: 0.3s;
+box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+}
+
+button.save:hover {
+background: #2c8b6d;
+transform: translateY(-2px);
+}
+
+ul {
+list-style: none;
+padding: 0;
+}
+
+li {
+background: #f1fdf9;
+border: 1px solid #c9f1e6;
+padding: 12px;
+border-radius: 8px;
+margin: 8px 0;
+font-size: 1rem;
+}
+
+footer {
+text-align: center;
+padding: 15px;
+margin-top: 30px;
+font-size: 0.9rem;
+color: #555;
+}
+</style>
+</head>
+<body>
+
+<header>
+<img src="logo.png" >
+<h1>Rotina Inteligente</h1>
+<p>Organize sua rotina escolar de forma simples!</p>
+</header>
+
+<nav>
+<button onclick="mostrar('inicio')">Início</button>
+<button onclick="mostrar('oque')"> O que é</button>
+<button onclick="mostrar('importancia')"> Importância</button>
+<button onclick="mostrar('planejador')"> Planejador</button>
+<button onclick="mostrar('atividades')">Atividades Salvas</button>
+</nav>
+
+<section id="inicio" class="active">
+<h2>Bem-vindo!</h2>
+<p>
+O <b>Rotina Inteligente</b> é um espaço pensado para ajudar estudantes a entenderem melhor
+a importância de manter uma rotina escolar organizada. Aqui você vai aprender sobre
+como uma rotina bem planejada pode transformar o dia a dia, aumentando a produtividade,
+diminuindo a ansiedade e melhorando os resultados nos estudos.
+</p>
+<p>
+Além de textos explicativos, este site oferece também um <b>planejador prático</b>, no qual você pode
+salvar suas atividades, registrar compromissos e visualizar o que já foi anotado.
+Dessa forma, teoria e prática caminham juntas para apoiar o seu aprendizado.
+</p>
+</section>
+
+<section id="oque">
+<h2>O que é a rotina ?</h2>
+<p>
+
+
+A rotina é parte essencial da vida humana e pode ser 
+compreendida como o conjunto de atividades realizadas
+ de maneira contínua, organizada e, muitas vezes,
+ previsível ao longo dos dias. Ela funciona como 
+ uma espécie de guia que orienta nossas ações,
+ possibilitando maior controle sobre o tempo 
+ e contribuindo para que possamos cumprir responsabilidades,
+ alcançar metas e ainda reservar momentos para o descanso e
+ o lazer. Ao contrário do que alguns acreditam, a rotina não
+ significa monotonia, mas sim organização e equilíbrio, pois
+ permite que cada indivíduo encontre uma forma de administrar
+ sua vida de maneira mais eficiente.
+<br>
+<br>
+Desde os primeiros anos de vida, somos apresentados à importância
+ da rotina. Na infância, por exemplo, os horários de dormir,
+ acordar, brincar, estudar e se alimentar são fundamentais 
+ para que a criança compreenda o valor da disciplina e da 
+ organização. Essa regularidade traz uma sensação de segurança,
+ pois o pequeno sabe o que esperar ao longo do dia, reduzindo 
+ a ansiedade e favorecendo o desenvolvimento saudável. Além disso, 
+ rotinas bem estruturadas auxiliam no aprendizado, pois criam
+ ambientes estáveis e adequados para o crescimento físico,
+ emocional e intelectual.
+ <br>
+<br>
+Na vida adulta, a rotina ganha ainda mais relevância.
+ Em um mundo marcado por exigências constantes e pela pressa
+ do dia a dia, ter horários estabelecidos ajuda a otimizar tarefas,
+ evitar atrasos e diminuir o estresse causado por imprevistos. 
+ Um trabalhador que organiza sua rotina, por exemplo, consegue 
+ equilibrar compromissos profissionais, estudos, cuidados pessoais
+ e tempo de lazer, prevenindo a sobrecarga e mantendo a qualidade 
+ de vida. Da mesma forma, estudantes que seguem um cronograma 
+ conseguem aproveitar melhor o tempo de estudo, revisar conteúdos
+ e descansar com tranquilidade, o que potencializa o rendimento
+ escolar ou acadêmico.
+ <br>
+ <br>
+
+Outro aspecto importante é que a rotina impacta diretamente a saúde 
+física e mental. Dormir e acordar em horários regulares, manter 
+uma alimentação equilibrada e praticar exercícios físicos de forma 
+constante são hábitos que fortalecem o organismo e previnem doenças.
+ Do ponto de vista psicológico, a rotina reduz a sensação de incerteza,
+ ajudando a controlar a ansiedade e proporcionando equilíbrio emocional. Ela cria um ritmo natural no qual corpo e mente se adaptam, 
+ aumentando a produtividade e a motivação.
+ <br>
+<br>
+Entretanto, é importante destacar que uma rotina não deve ser encarada
+ como algo rígido ou inflexível. Ela deve servir como base de organização,
+ mas sempre permitir momentos de descanso, lazer e espontaneidade.
+ A flexibilidade dentro da rotina garante que a pessoa não se sinta
+ aprisionada e consiga lidar melhor com imprevistos ou mudanças
+ inesperadas. Assim, a rotina torna-se uma aliada para o bem-estar, 
+ e não uma fonte de pressão.
+
+
+
+  <br>
+
+</p>
+<p>
+
+</p>
+</section>
+
+<section id="importancia">
+<h2>Por que a rotina escolar é importante?</h2>
+<p>
+
+
+A rotina escolar pode ser entendida como a organização das atividades
+ realizadas pelos estudantes ao longo do dia, tanto dentro quanto fora
+ da escola. Ela envolve desde os horários de entrada e saída, 
+ a sequência das aulas, o momento do recreio e das avaliações,
+ até as tarefas de casa, revisões e preparação para provas. 
+ Essa estrutura não é apenas um detalhe do cotidiano: é um elemento 
+ essencial para a formação acadêmica, pessoal e social dos alunos.
+<br>
+<br>
+
+Dentro da escola, a rotina garante que o tempo seja distribuído  
+de maneira equilibrada entre as diferentes disciplinas e atividades.
+ Assim, o estudante consegue ter contato com diversas áreas do 
+ conhecimento, desenvolvendo habilidades variadas e ampliando
+ sua formação. Além disso, a previsibilidade da rotina traz segurança,
+ já que o aluno sabe o que esperar em cada parte do dia.
+ <br>
+ <br>
+
+Fora da escola, a continuidade dessa organização também faz diferença. 
+O momento de realizar as lições de casa, revisar conteúdos, estudar 
+para avaliações ou se dedicar a projetos em grupo contribui para 
+consolidar o aprendizado. Com isso, o estudante não apenas reforça 
+o que viu em sala de aula, mas também aprende a gerir o próprio 
+tempo e a assumir responsabilidades.
+<br>
+<br>
+
+
+A importância da rotina escolar vai além da aprendizagem de conteúdos.
+ Ela ajuda a desenvolver disciplina e foco, reduzindo a procrastinação
+ e aumentando a capacidade de concentração. Estudantes que seguem uma
+ rotina organizada tendem a se sentir mais preparados, o que diminui 
+ a ansiedade em períodos de provas ou trabalhos importantes. Ao mesmo
+ tempo, a rotina possibilita que eles aproveitem melhor o tempo, 
+ equilibrando momentos de estudo com lazer e descanso.
+<br>
+<br>
+Outro aspecto relevante é que a rotina escolar também contribui para 
+a criação de hábitos saudáveis. Ter horários definidos para dormir,
+ se alimentar e praticar atividades físicas faz parte de um estilo 
+ de vida equilibrado. Esse cuidado reflete diretamente no desempenho
+ acadêmico: um estudante descansado e bem nutrido tem mais energia,
+ memória e disposição para aprender.
+<br>
+<br>
+Além do desenvolvimento individual, a rotina escolar fortalece valores
+ como responsabilidade, autonomia e organização. No longo prazo,
+ esses aprendizados se estendem para a vida pessoal e profissional, 
+ preparando os alunos para lidar com os desafios do futuro de forma
+ mais estruturada e confiante.
+<br>
+<br>
+Em resumo, a rotina escolar não é apenas uma questão de horários 
+e tarefas. Ela é uma ferramenta poderosa de crescimento,
+ que transforma pequenas atitudes diárias em grandes conquistas. 
+ Seguir uma rotina bem planejada permite ao estudante aprender mais,
+viver de forma mais equilibrada e construir uma base sólida para
+ o sucesso acadêmico e pessoal.
+<br>
+</p>
+</section>
+
+<section id="planejador">
+<h2>Planejador da Rotina</h2>
+<p>
+Aqui você pode anotar as suas atividades e compromissos.
+Preencha a data, a hora e descreva a tarefa que deseja salvar.
+Assim, você terá tudo registrado e poderá visualizar de forma clara
+como está a sua semana ou o seu dia.
+</p>
+<label>Data:</label>
+<input type="date" id="data">
+<label>Hora:</label>
+<input type="time" id="hora">
+<label>Tarefa:</label>
+<textarea id="tarefa" placeholder="Exemplo: Revisar capítulo de matemática"></textarea>
+<button class="save" onclick="salvar()">Salvar</button>
+</section>
+
+<section id="atividades">
+<h2>Atividades Salvas</h2>
+<p>
+Todas as atividades que você salvar aparecerão aqui, organizadas por data e hora.
+Dessa forma, você pode acompanhar seus compromissos e não esquecer de nenhuma tarefa importante.
+</p>
+<ul id="lista"></ul>
+</section>
+
+<footer>
+&copy; 2025 Rotina Inteligente - Seu organizador escolar
+</footer>
+
+<script>
+function mostrar(id) {
+document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+document.getElementById(id).classList.add("active");
+if (id === "atividades") {
+mostrarAtividades();
+}
+}
+
+function salvar() {
+let data = document.getElementById("data").value;
+let hora = document.getElementById("hora").value;
+let tarefa = document.getElementById("tarefa").value;
+
+if (data && hora && tarefa) {
+let atividades = JSON.parse(localStorage.getItem("atividades")) || [];
+atividades.push({data, hora, tarefa});
+localStorage.setItem("atividades", JSON.stringify(atividades));
+alert("Atividade salva com sucesso!");
+document.getElementById("data").value = "";
+document.getElementById("hora").value = "";
+document.getElementById("tarefa").value = "";
+} else {
+alert("Preencha todos os campos antes de salvar!");
+}
+}
+
+function mostrarAtividades() {
+let lista = document.getElementById("lista");
+lista.innerHTML = "";
+let atividades = JSON.parse(localStorage.getItem("atividades")) || [];
+
+if (atividades.length === 0) {
+lista.innerHTML = "<li>Nenhuma atividade salva ainda.</li>";
+return;
+}
+
+atividades.sort((a, b) => (a.data + a.hora).localeCompare(b.data + b.hora));
+
+atividades.forEach(atv => {
+let item = document.createElement("li");
+item.textContent = `${atv.data} ${atv.hora} - ${atv.tarefa}`;
+lista.appendChild(item);
+});
+}
+</script>
+
+</body>
+</html>
